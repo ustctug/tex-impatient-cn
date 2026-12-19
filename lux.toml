@@ -1,0 +1,32 @@
+package = "tex-impatient-cn"
+version = "0.1.0"
+lua = ">=5.1"
+
+[description]
+summary = "TeX for the Impatient 中文版"
+homepage = "https://github.com/CTeX-org/tex-impatient-cn"
+maintainer = "CTeX.org"
+labels = ["Book", "Chinese", "TeX"]
+license = "GFDL-1.3"
+
+[build_dependencies]
+light-latex-make = ">=1.2.0"
+luatex = ">=0.3.20"
+makeindex = ">=2.1.2"
+psnfss = ">=9.3"
+fandol = ">=1.3"
+mflogo = ">=2.0"
+knuth-lib = ">=2021.2.5"
+graphics-pln = ">=2024.6.19"
+eplain = ">=3.14"
+iftex = ">=1.0.7"
+luatex85 = ">=1.0"
+luatexja = ">=2025.7.23"
+ctablestack = ">=1.0"
+
+[build]
+type = "command"
+build_command = "llmk"
+
+[build.install.conf]
+"../doc/book.pdf" = "book.pdf"
